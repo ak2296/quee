@@ -35,18 +35,23 @@ video { width: 100%; max-width: 380px; display: block; margin: 0 auto; border-ra
 .lock { background: var(--tint); border-color: #c8e3d6; }
 .lock h2 { color: var(--green); }
 footer { text-align: center; font-size: 13px; color: var(--muted); padding: 0 20px 40px; max-width: 700px; margin: 0 auto; }
+header { background: var(--green); color: #fff; padding: 36px 20px 30px; text-align: center; }
+header img { width: 84px; height: 84px; border-radius: 20px; box-shadow: 0 0 0 3px rgba(255,255,255,.35); }
+h1 { margin: 14px 0 4px; font-size: 30px; font-weight: 600; }
+header p { margin: 0; opacity: .9; }
 </style>
 </head>
 <body>
 <header>
-  <img src="ikon.png" alt="Quee">
-  <h1>Skanna. Kontrollera. Skicka till redovisaren.</h1>
-  <p>Quee läser dina Z-rapporter, fakturor och kvitton och gör ordning på månaden.</p>
+  <img src="ikon.png" alt="">
+  <h1>Quee</h1>
+  <p>Fakturor, kvitton och Z-rapporter – för Android-mobil och surfplatta</p>
 </header>
 <main>
   <div class="card">
-    <video controls playsinline muted loop preload="metadata" poster="media/skarm-1.png" src="media/quee-video.mp4"></video>
-    <p class="small">Så fungerar Quee på 45 sekunder</p>
+    <a class="btn" id="dl" href="https://github.com/ak2296/quee/releases/latest/download/Quee.apk">Ladda ner och prova en vecka gratis</a>
+    <p class="small"><b>Startade inte nedladdningen? Tryck på knappen.</b><br>Android 7.0 eller senare</p>
+    <a class="btn alt" href="./#installera">Så installerar du appen</a>
   </div>
 
   <div class="card">
@@ -76,18 +81,25 @@ footer { text-align: center; font-size: 13px; color: var(--muted); padding: 0 20
   <div class="card price">
     <h2>Pris</h2>
     <!-- PRIS: ändra bara raden nedan -->
-    <div class="amount">299 kr<span> / månad, inkl. moms</span></div>
-    <div class="small" style="margin:4px 0 0">3 299 kr vid årsbetalning</div>
+    <div class="amount">299 kr<span> / månad</span></div>
+    <div class="small" style="margin:4px 0 0">inkl. moms · 3 299 kr vid årsbetalning</div>
     <ul>
       <li>Första veckan är gratis</li>
       <li>Alla funktioner ingår: skanning, rapporter, SIE-fil och redovisarpaket</li>
       <li>Du ser vad som sparas innan det sparas</li>
     </ul>
     <p class="small">En redovisningskonsult kostar ofta flera hundra kronor per timme. Med färdigt underlag går det snabbare för både dig och din redovisare.</p>
-    <a class="btn" href="https://github.com/ak2296/quee/releases/latest/download/Quee.apk">Ladda ner och prova en vecka gratis</a>
-    <a class="btn alt" href="./">Så installerar du appen</a>
   </div>
+  <div class="card">
+    <video controls playsinline loop preload="metadata" poster="media/skarm-1.png" src="media/quee-video.mp4"></video>
+    <p class="small">Så fungerar Quee på 45 sekunder</p>
+  </div>
+
 </main>
 <footer>Quee förbereder och sorterar underlag. Moms och skatt i appen är beräknade och ersätter inte din redovisare eller en deklaration. Finns för Android.</footer>
+<script>
+// The download starts a moment after the page has opened; the button still works if the browser blocks that.
+setTimeout(function () { location.href = document.getElementById("dl").href; }, 1200);
+</script>
 </body>
 </html>

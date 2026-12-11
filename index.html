@@ -28,24 +28,19 @@ footer { text-align: center; font-size: 13px; color: var(--muted); padding-botto
 </head>
 <body>
 <header>
-  <img src="ikon.png" alt="">
-  <h1>Quee</h1>
-  <p>Fakturor, kvitton och Z-rapporter – för Android-mobil och surfplatta</p>
+  <img src="ikon.png" alt="Quee">
+  <h1>Skanna. Kontrollera. Skicka till redovisaren.</h1>
+  <p>Quee läser dina Z-rapporter, fakturor och kvitton och gör ordning på månaden.</p>
 </header>
 <main>
-  <div class="card">
-    <p class="small" style="margin:0 0 12px">Startade inte nedladdningen av sig själv? Tryck på knappen nedan.</p>
+  <div class="card" id="hamta">
     <a class="btn" id="dl" href="https://github.com/ak2296/quee/releases/latest/download/Quee.apk">Ladda ner appen</a>
-    <p class="small">Senaste versionen · Android 7.0 eller senare</p>
-  </div>
-  <div class="card">
-    <h2>Se hur Quee fungerar</h2>
-    <video controls playsinline preload="none" poster="media/skarm-1.png" src="media/quee-video.mp4" style="display:block;width:100%;max-width:280px;margin:0 auto;border-radius:14px"></video>
+    <p class="small"><b>Startade inte nedladdningen? Tryck på knappen.</b><br>Senaste versionen · Android 7.0 eller senare</p>
   </div>
   <div class="card">
     <h2>Så installerar du</h2>
     <ol>
-      <li>Nedladdningen startar av sig själv. Startar den inte, tryck på <b>Ladda ner appen</b>. Vänta tills filen är nedladdad.</li>
+      <li>Tryck på <a href="https://github.com/ak2296/quee/releases/latest/download/Quee.apk" style="color:var(--green)"><b>Ladda ner appen</b></a> om filen inte redan laddas ner. Vänta tills den är klar.</li>
       <li>Öppna filen <b>Quee.apk</b>.</li>
       <li>Frågar telefonen om installation från okänd källa: välj <b>Inställningar</b>, slå på <b>Tillåt från den här källan</b> och gå tillbaka.</li>
       <li>Tryck på <b>Installera</b>.</li>
@@ -55,11 +50,21 @@ footer { text-align: center; font-size: 13px; color: var(--muted); padding-botto
   <div class="card note">
     <b>Uppdatera:</b> en ny version installeras på samma sätt och läggs över den gamla. Dina uppgifter finns kvar. Ta inte bort appen före en uppdatering.
   </div>
+  <div class="card" id="film">
+    <h2>Se hur Quee fungerar</h2>
+    <video controls playsinline preload="none" poster="media/skarm-1.png" src="media/quee-video.mp4" style="display:block;width:100%;max-width:280px;margin:0 auto;border-radius:14px"></video>
+  </div>
 </main>
 <footer>Appen kräver en aktiveringskod för att skanna och spara.</footer>
 <script>
-// Starts the download a moment after the page has opened. The button above still works without this.
-setTimeout(function () { location.href = document.getElementById("dl").href; }, 1200);
+// "#installera" shows the installation guide only. Otherwise the download starts a moment after
+// the page has opened; the button still works if the browser blocks that.
+if (location.hash === "#installera") {
+  document.getElementById("hamta").style.display = "none";
+  document.getElementById("film").style.display = "none";
+} else {
+  setTimeout(function () { location.href = document.getElementById("dl").href; }, 1200);
+}
 </script>
 </body>
 </html>

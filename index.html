@@ -50,10 +50,6 @@ footer { text-align: center; font-size: 13px; color: var(--muted); padding-botto
   <div class="card note">
     <b>Uppdatera:</b> en ny version installeras på samma sätt och läggs över den gamla. Dina uppgifter finns kvar. Ta inte bort appen före en uppdatering.
   </div>
-  <div class="card" id="film">
-    <h2>Se hur Quee fungerar</h2>
-    <video controls playsinline preload="none" poster="media/skarm-1.png" src="media/quee-video.mp4" style="display:block;width:100%;max-width:280px;margin:0 auto;border-radius:14px"></video>
-  </div>
 </main>
 <footer>Appen kräver en aktiveringskod för att skanna och spara.</footer>
 <script>
@@ -61,7 +57,6 @@ footer { text-align: center; font-size: 13px; color: var(--muted); padding-botto
 // the page has opened; the button still works if the browser blocks that.
 if (location.hash === "#installera") {
   document.getElementById("hamta").style.display = "none";
-  document.getElementById("film").style.display = "none";
 } else {
   setTimeout(function () { location.href = document.getElementById("dl").href; }, 1200);
 }

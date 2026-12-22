@@ -19,13 +19,14 @@
 
 <h2>Säkerhetskopior</h2>
 <p>Säkerhetskopior krypteras med ditt lösenord. Du väljer själv var de sparas. Vi får varken kopian eller lösenordet.</p>
+<p><b>Återställning (om du slår på den):</b> appen skapar en återställningskod som också öppnar dina kopior. Quee sparar koden tillsammans med företagets namn, organisationsnummer och e-postadress hos Google Firebase. E-postadressen sparas för att vi ska kunna kontakta dig och skicka koden till dig när du har glömt lösenordet. Vi har inte dina kopior. Uppgifterna sparas tills du ber oss radera dem.</p>
 
 <h2>Google Drive (om du kopplar det)</h2>
 <p>Kopplar du Google Drive sparar appen din krypterade säkerhetskopia i mappen Quee på <b>din egen</b> Drive. Appen kommer bara åt filer som den själv har skapat (behörigheten <code>drive.file</code>). Den läser inte dina andra filer, och inga uppgifter från Google skickas till oss eller någon annan. Du kan när som helst koppla från i appen eller ta bort åtkomsten på <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>, och radera filerna på din Drive.</p>
 <p>Appens användning av uppgifter från Googles API:er följer <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, inklusive kraven på begränsad användning.</p>
 
 <h2>Aktivering av appen</h2>
-<p>Vid aktivering skickas företagets namn, organisationsnummer, adressen om den är ifylld och ett kontrollvärde (hash) räknat ur namn och organisationsnummer till Quees aktiveringstjänst hos Google Firebase. För enskild firma är organisationsnumret ditt personnummer. Uppgifterna används bara för att aktivera appen och hålla reda på provperioden. En beställning som inte leder till aktivering raderas efter 30 dagar. För aktiverade kunder raderas uppgifterna några dagar efter att licensen har gått ut. Raderingen görs när vi nästa gång går igenom beställningarna. Kontrollvärdet för provperioden sparas längre, så att provperioden bara kan startas en gång.</p>
+<p>Vid aktivering skickas företagets namn, organisationsnummer, adressen och e-postadressen om de är ifyllda och ett kontrollvärde (hash) räknat ur namn och organisationsnummer till Quees aktiveringstjänst hos Google Firebase. För enskild firma är organisationsnumret ditt personnummer. Uppgifterna används bara för att aktivera appen och hålla reda på provperioden. En beställning som inte leder till aktivering raderas efter 30 dagar. För aktiverade kunder raderas uppgifterna några dagar efter att licensen har gått ut. Raderingen görs när vi nästa gång går igenom beställningarna. Kontrollvärdet för provperioden sparas längre, så att provperioden bara kan startas en gång.</p>
 
 <h2>Val som du själv gör</h2>
 <ul>
